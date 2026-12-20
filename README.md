@@ -1,16 +1,19 @@
 # AniVerse – Portal Informasi dan Database Anime (Flutter)
 
-Aplikasi AniVerse dibuat berdasarkan proposal Kelompok III (Albert Marcell, Gleen Hensu,
-Chatherine Aliensky) dengan materi mata kuliah Pemrograman Aplikasi Bergerak I.
+Kelompok III :
+1. Chatherine Aliensky – 2529250064
+2. Gleen Hensu – 2529250008
+3. Peter King – 2529250007
+4. Albert Marcel – 2529250009 
 
 ## Cara menjalankan
 
 ```bash
 flutter pub get
-flutter run            # Android (emulator/HP) atau Windows
+flutter run           
 ```
 
-Akun bawaan (dibuat otomatis saat pertama kali dijalankan):
+Akun bawaan :
 
 | Role   | Email                | Password  |
 |--------|----------------------|-----------|
